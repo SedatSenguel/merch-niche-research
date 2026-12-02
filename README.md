@@ -1,5 +1,3 @@
-# merch-niche-research
-Private local tool for print-on-demand niche research using aggregated Etsy listing data (read-only).
 # Merch Niche Research (private)
 
 A small private research tool that runs locally on my own computer and is used only by me.
